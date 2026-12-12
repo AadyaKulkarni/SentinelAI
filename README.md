@@ -8,7 +8,7 @@ and automated reasoning.
 
 ## Project Status
 
-🚧 Under active development.
+🚧 Under active progression.
 
 ## Planned Capabilities
 
